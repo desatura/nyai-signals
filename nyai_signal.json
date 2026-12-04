@@ -1,6 +1,6 @@
 {
   "ver": 2,
-  "updated": 1796400353,
+  "updated": 1796400532,
   "pairs": {
     "XAU_USD": {
       "ver": 2,
@@ -8,13 +8,13 @@
       "mode": "scalp",
       "side": "NONE",
       "trend": "SELL",
-      "strength": 37,
-      "reversal": 54,
-      "continuation": 24,
-      "regime": "REVERSAL WATCH",
-      "px": 3723.39,
+      "strength": 81,
+      "reversal": 0,
+      "continuation": 99,
+      "regime": "CONTINUATION BIAS",
+      "px": 51168.295,
       "id": "NYT5988001",
-      "t": 1796400350
+      "t": 1796400530
     }
   }
 }
