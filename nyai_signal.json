@@ -1,20 +1,20 @@
 {
   "ver": 2,
-  "updated": 1796910533,
+  "updated": 1796910649,
   "pairs": {
     "XAU_USD": {
       "ver": 2,
       "sym": "XAU_USD",
       "mode": "scalp",
       "side": "NONE",
-      "trend": "BUY",
-      "strength": 45,
-      "reversal": 1,
-      "continuation": 65,
-      "regime": "NO CLEAR EDGE",
-      "px": 3759.25,
-      "id": "NYT5989701",
-      "t": 1796910525
+      "trend": "SELL",
+      "strength": 66,
+      "reversal": 14,
+      "continuation": 86,
+      "regime": "CONTINUATION BIAS",
+      "px": 47935.975,
+      "id": "NYT5989702",
+      "t": 1796910645
     }
   }
 }
