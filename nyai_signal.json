@@ -1,25 +1,20 @@
 {
   "ver": 2,
-  "updated": 1798204187,
+  "updated": 1798204364,
   "pairs": {
     "XAU_USD": {
       "ver": 2,
       "sym": "XAU_USD",
       "mode": "scalp",
-      "side": "BUY",
+      "side": "NONE",
       "trend": "BUY",
-      "strength": 66,
+      "strength": 67,
       "reversal": 1,
-      "continuation": 57,
+      "continuation": 58,
       "regime": "CONTINUATION BIAS",
-      "px": 49667.075,
-      "entry": 49768.3806928204,
-      "sl": 49009.4516582892,
-      "tp": 50688.23,
-      "rr": 1.21203599457473,
-      "hz": "SCALP",
-      "id": "NY1798204129-359",
-      "t": 1798204185
+      "px": 49683.325,
+      "id": "NYT5994014",
+      "t": 1798204357
     }
   }
 }
